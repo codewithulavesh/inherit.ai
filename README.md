@@ -1,0 +1,17 @@
+# AI Learning Journey 2025
+
+This repository documents my AI/ML learning journey throughout 2025.
+
+## Topics Covered
+- Machine Learning Fundamentals
+- Deep Learning & Neural Networks
+- Natural Language Processing
+- Computer Vision
+- Reinforcement Learning
+- AI Ethics and Responsible AI
+
+## Progress Tracker
+Updated regularly with new learnings and projects.
+## 2025-01-02
+Added notes on supervised learning
+
