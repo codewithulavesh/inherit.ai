@@ -3,3 +3,6 @@
 ## 2025-01-06
 Updated model evaluation metrics
 
+## 2025-01-09
+Updated cross-validation techniques
+
