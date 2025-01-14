@@ -9,3 +9,6 @@ Updated cross-validation techniques
 ## 2025-01-14
 Added K-means clustering
 
+## 2025-01-14
+Added sentiment analysis notes
+
