@@ -6,3 +6,6 @@ Updated model evaluation metrics
 ## 2025-01-09
 Updated cross-validation techniques
 
+## 2025-01-14
+Added K-means clustering
+
