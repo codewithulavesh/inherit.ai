@@ -18,3 +18,6 @@ Added notes on supervised learning
 ## 2025-01-08
 Updated model evaluation metrics
 
+## 2025-01-15
+Added computer vision techniques
+
