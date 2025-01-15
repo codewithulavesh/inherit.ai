@@ -9,3 +9,6 @@ Implemented random forest
 ## 2025-01-09
 Implemented logistic regression
 
+## 2025-01-15
+Added feature engineering techniques
+
