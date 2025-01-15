@@ -6,3 +6,6 @@ Added sentiment analysis notes
 ## 2025-01-14
 Updated model evaluation metrics
 
+## 2025-01-15
+Updated backpropagation notes
+
