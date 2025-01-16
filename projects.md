@@ -12,3 +12,6 @@ Implemented logistic regression
 ## 2025-01-15
 Added feature engineering techniques
 
+## 2025-01-16
+Implemented autoencoder
+
