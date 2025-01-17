@@ -15,3 +15,6 @@ Added feature engineering techniques
 ## 2025-01-16
 Implemented autoencoder
 
+## 2025-01-17
+Added transformer notes
+
