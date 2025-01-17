@@ -21,3 +21,6 @@ Updated model evaluation metrics
 ## 2025-01-15
 Added computer vision techniques
 
+## 2025-01-17
+Added sentiment analysis notes
+
