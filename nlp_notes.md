@@ -12,3 +12,6 @@ Added K-means clustering
 ## 2025-01-14
 Added sentiment analysis notes
 
+## 2025-01-20
+Updated image classification model
+
