@@ -9,3 +9,6 @@ Implemented logistic regression
 ## 2025-01-18
 Updated backpropagation notes
 
+## 2025-01-21
+Added K-means clustering
+
