@@ -9,3 +9,6 @@ Updated model evaluation metrics
 ## 2025-01-15
 Updated backpropagation notes
 
+## 2025-01-21
+Implemented object detection
+
