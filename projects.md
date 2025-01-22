@@ -18,3 +18,6 @@ Implemented autoencoder
 ## 2025-01-17
 Added transformer notes
 
+## 2025-01-22
+Implemented attention mechanism
+
