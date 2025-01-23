@@ -9,3 +9,6 @@ Added GAN architecture
 ## 2025-01-13
 Implemented Q-learning algorithm
 
+## 2025-01-23
+Added reinforcement learning basics
+
