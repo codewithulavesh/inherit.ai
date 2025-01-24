@@ -15,3 +15,6 @@ Added sentiment analysis notes
 ## 2025-01-20
 Updated image classification model
 
+## 2025-01-24
+Updated image classification model
+
