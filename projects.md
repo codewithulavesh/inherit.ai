@@ -21,3 +21,6 @@ Added transformer notes
 ## 2025-01-22
 Implemented attention mechanism
 
+## 2025-01-24
+Implemented gradient descent algorithm
+
