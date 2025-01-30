@@ -12,3 +12,6 @@ Updated backpropagation notes
 ## 2025-01-21
 Added K-means clustering
 
+## 2025-01-30
+Added ensemble methods
+
