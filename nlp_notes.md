@@ -18,3 +18,6 @@ Updated image classification model
 ## 2025-01-24
 Updated image classification model
 
+## 2025-01-31
+Added reinforcement learning basics
+
