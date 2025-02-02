@@ -18,3 +18,6 @@ Updated image classification model
 ## 2025-01-22
 Implemented attention mechanism
 
+## 2025-02-02
+Added bias-variance tradeoff
+
