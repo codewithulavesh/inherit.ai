@@ -21,3 +21,6 @@ Updated image classification model
 ## 2025-01-31
 Added reinforcement learning basics
 
+## 2025-02-03
+Added GAN architecture
+
