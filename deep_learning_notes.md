@@ -15,3 +15,6 @@ Added K-means clustering
 ## 2025-01-30
 Added ensemble methods
 
+## 2025-02-04
+Updated model evaluation metrics
+
