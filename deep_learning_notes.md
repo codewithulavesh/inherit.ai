@@ -18,3 +18,6 @@ Added ensemble methods
 ## 2025-02-04
 Updated model evaluation metrics
 
+## 2025-02-05
+Updated SVM implementation
+
