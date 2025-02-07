@@ -15,3 +15,6 @@ Added reinforcement learning basics
 ## 2025-01-30
 Implemented random forest
 
+## 2025-02-07
+Added deep learning optimizers
+
