@@ -27,3 +27,6 @@ Implemented gradient descent algorithm
 ## 2025-01-25
 Added computer vision techniques
 
+## 2025-02-07
+Added decision tree notes
+
