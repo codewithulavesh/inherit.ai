@@ -21,3 +21,6 @@ Implemented attention mechanism
 ## 2025-02-02
 Added bias-variance tradeoff
 
+## 2025-02-09
+Added computer vision techniques
+
