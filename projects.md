@@ -36,3 +36,6 @@ Implemented logistic regression
 ## 2025-02-07
 Updated RNN implementation
 
+## 2025-02-09
+Added transformer notes
+
