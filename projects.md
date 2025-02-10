@@ -39,3 +39,6 @@ Updated RNN implementation
 ## 2025-02-09
 Added transformer notes
 
+## 2025-02-10
+Updated model evaluation metrics
+
