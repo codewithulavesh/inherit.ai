@@ -24,3 +24,6 @@ Added bias-variance tradeoff
 ## 2025-02-09
 Added computer vision techniques
 
+## 2025-02-12
+Updated cross-validation techniques
+
