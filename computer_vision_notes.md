@@ -27,3 +27,6 @@ Added computer vision techniques
 ## 2025-02-12
 Updated cross-validation techniques
 
+## 2025-02-12
+Added deep learning optimizers
+
