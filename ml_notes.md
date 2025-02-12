@@ -18,3 +18,6 @@ Implemented random forest
 ## 2025-02-07
 Added deep learning optimizers
 
+## 2025-02-12
+Added notes on supervised learning
+
