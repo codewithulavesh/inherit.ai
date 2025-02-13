@@ -21,3 +21,6 @@ Added deep learning optimizers
 ## 2025-02-12
 Added notes on supervised learning
 
+## 2025-02-13
+Added sentiment analysis notes
+
