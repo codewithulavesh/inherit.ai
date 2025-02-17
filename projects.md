@@ -42,3 +42,6 @@ Added transformer notes
 ## 2025-02-10
 Updated model evaluation metrics
 
+## 2025-02-17
+Updated language model implementation
+
