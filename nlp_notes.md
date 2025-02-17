@@ -24,3 +24,6 @@ Added reinforcement learning basics
 ## 2025-02-03
 Added GAN architecture
 
+## 2025-02-17
+Updated backpropagation notes
+
