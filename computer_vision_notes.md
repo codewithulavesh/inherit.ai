@@ -33,3 +33,6 @@ Added deep learning optimizers
 ## 2025-02-17
 Implemented random forest
 
+## 2025-02-17
+Added transfer learning notes
+
