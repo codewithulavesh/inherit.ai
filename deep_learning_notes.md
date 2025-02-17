@@ -21,3 +21,6 @@ Updated model evaluation metrics
 ## 2025-02-05
 Updated SVM implementation
 
+## 2025-02-17
+Updated model evaluation metrics
+
