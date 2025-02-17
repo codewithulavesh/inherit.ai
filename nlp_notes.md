@@ -27,3 +27,6 @@ Added GAN architecture
 ## 2025-02-17
 Updated backpropagation notes
 
+## 2025-02-17
+Added bias-variance tradeoff
+
