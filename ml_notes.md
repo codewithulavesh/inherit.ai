@@ -24,3 +24,6 @@ Added notes on supervised learning
 ## 2025-02-13
 Added sentiment analysis notes
 
+## 2025-02-20
+Added ensemble methods
+
