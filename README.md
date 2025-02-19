@@ -27,3 +27,6 @@ Added sentiment analysis notes
 ## 2025-02-04
 Added NLP preprocessing techniques
 
+## 2025-02-19
+Implemented logistic regression
+
