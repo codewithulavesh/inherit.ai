@@ -27,3 +27,6 @@ Added sentiment analysis notes
 ## 2025-02-20
 Added ensemble methods
 
+## 2025-02-20
+Implemented Q-learning algorithm
+
