@@ -45,3 +45,6 @@ Updated model evaluation metrics
 ## 2025-02-17
 Updated language model implementation
 
+## 2025-02-20
+Updated SVM implementation
+
