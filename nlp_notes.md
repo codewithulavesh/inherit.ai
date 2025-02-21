@@ -30,3 +30,6 @@ Updated backpropagation notes
 ## 2025-02-17
 Added bias-variance tradeoff
 
+## 2025-02-21
+Updated image classification model
+
