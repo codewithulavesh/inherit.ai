@@ -39,3 +39,6 @@ Added transfer learning notes
 ## 2025-02-21
 Added notes on supervised learning
 
+## 2025-02-21
+Implemented Q-learning algorithm
+
