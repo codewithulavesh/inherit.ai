@@ -36,3 +36,6 @@ Implemented random forest
 ## 2025-02-17
 Added transfer learning notes
 
+## 2025-02-21
+Added notes on supervised learning
+
