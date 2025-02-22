@@ -30,3 +30,6 @@ Added ensemble methods
 ## 2025-02-20
 Implemented Q-learning algorithm
 
+## 2025-02-22
+Added transfer learning notes
+
