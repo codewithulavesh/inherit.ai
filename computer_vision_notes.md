@@ -42,3 +42,6 @@ Added notes on supervised learning
 ## 2025-02-21
 Implemented Q-learning algorithm
 
+## 2025-02-24
+Added CNN explanation
+
