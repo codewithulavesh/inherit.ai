@@ -30,3 +30,6 @@ Added NLP preprocessing techniques
 ## 2025-02-19
 Implemented logistic regression
 
+## 2025-02-24
+Updated backpropagation notes
+
