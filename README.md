@@ -33,3 +33,6 @@ Implemented logistic regression
 ## 2025-02-24
 Updated backpropagation notes
 
+## 2025-02-25
+Updated language model implementation
+
