@@ -33,3 +33,6 @@ Added bias-variance tradeoff
 ## 2025-02-21
 Updated image classification model
 
+## 2025-02-26
+Implemented gradient descent algorithm
+
