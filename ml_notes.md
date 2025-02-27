@@ -36,3 +36,6 @@ Added transfer learning notes
 ## 2025-02-24
 Updated neural network architecture
 
+## 2025-02-27
+Implemented object detection
+
