@@ -45,3 +45,6 @@ Implemented Q-learning algorithm
 ## 2025-02-24
 Added CNN explanation
 
+## 2025-02-27
+Added computer vision techniques
+
