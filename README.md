@@ -36,3 +36,6 @@ Updated backpropagation notes
 ## 2025-02-25
 Updated language model implementation
 
+## 2025-02-28
+Updated neural network architecture
+
