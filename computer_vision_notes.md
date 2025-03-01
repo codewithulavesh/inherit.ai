@@ -48,3 +48,6 @@ Added CNN explanation
 ## 2025-02-27
 Added computer vision techniques
 
+## 2025-03-01
+Added ensemble methods
+
