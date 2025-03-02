@@ -36,3 +36,6 @@ Updated image classification model
 ## 2025-02-26
 Implemented gradient descent algorithm
 
+## 2025-03-02
+Implemented autoencoder
+
