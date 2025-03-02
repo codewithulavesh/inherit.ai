@@ -48,3 +48,6 @@ Updated language model implementation
 ## 2025-02-20
 Updated SVM implementation
 
+## 2025-03-02
+Added deep learning optimizers
+
