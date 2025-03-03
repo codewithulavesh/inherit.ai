@@ -39,3 +39,6 @@ Updated language model implementation
 ## 2025-02-28
 Updated neural network architecture
 
+## 2025-03-03
+Added K-means clustering
+
