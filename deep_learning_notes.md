@@ -27,3 +27,6 @@ Updated model evaluation metrics
 ## 2025-02-18
 Added NLP preprocessing techniques
 
+## 2025-03-03
+Updated RNN implementation
+
