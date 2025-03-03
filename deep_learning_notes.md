@@ -30,3 +30,6 @@ Added NLP preprocessing techniques
 ## 2025-03-03
 Updated RNN implementation
 
+## 2025-03-03
+Implemented autoencoder
+
