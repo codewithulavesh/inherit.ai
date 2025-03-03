@@ -42,3 +42,6 @@ Updated neural network architecture
 ## 2025-03-03
 Added K-means clustering
 
+## 2025-03-03
+Added bias-variance tradeoff
+
