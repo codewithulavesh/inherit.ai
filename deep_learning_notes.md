@@ -33,3 +33,6 @@ Updated RNN implementation
 ## 2025-03-03
 Implemented autoencoder
 
+## 2025-03-04
+Updated backpropagation notes
+
