@@ -51,3 +51,6 @@ Added computer vision techniques
 ## 2025-03-01
 Added ensemble methods
 
+## 2025-03-05
+Added reinforcement learning basics
+
