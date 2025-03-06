@@ -45,3 +45,6 @@ Added K-means clustering
 ## 2025-03-03
 Added bias-variance tradeoff
 
+## 2025-03-06
+Added reinforcement learning basics
+
