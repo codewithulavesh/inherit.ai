@@ -54,3 +54,6 @@ Added ensemble methods
 ## 2025-03-05
 Added reinforcement learning basics
 
+## 2025-03-07
+Implemented object detection
+
