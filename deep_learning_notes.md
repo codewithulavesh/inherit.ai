@@ -36,3 +36,6 @@ Implemented autoencoder
 ## 2025-03-04
 Updated backpropagation notes
 
+## 2025-03-07
+Added bias-variance tradeoff
+
