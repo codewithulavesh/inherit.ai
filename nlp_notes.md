@@ -39,3 +39,6 @@ Implemented gradient descent algorithm
 ## 2025-03-02
 Implemented autoencoder
 
+## 2025-03-07
+Added CNN explanation
+
