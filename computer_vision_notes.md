@@ -57,3 +57,6 @@ Added reinforcement learning basics
 ## 2025-03-07
 Implemented object detection
 
+## 2025-03-08
+Added sentiment analysis notes
+
