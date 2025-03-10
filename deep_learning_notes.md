@@ -39,3 +39,6 @@ Updated backpropagation notes
 ## 2025-03-07
 Added bias-variance tradeoff
 
+## 2025-03-10
+Implemented object detection
+
