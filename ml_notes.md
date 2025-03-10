@@ -39,3 +39,6 @@ Updated neural network architecture
 ## 2025-02-27
 Implemented object detection
 
+## 2025-03-10
+Added deep learning optimizers
+
