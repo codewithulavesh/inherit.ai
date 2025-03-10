@@ -60,3 +60,6 @@ Implemented random forest
 ## 2025-03-09
 Updated model evaluation metrics
 
+## 2025-03-10
+Added CNN explanation
+
