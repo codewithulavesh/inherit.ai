@@ -42,3 +42,6 @@ Implemented autoencoder
 ## 2025-03-07
 Added CNN explanation
 
+## 2025-03-11
+Implemented random forest
+
