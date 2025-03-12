@@ -63,3 +63,6 @@ Updated model evaluation metrics
 ## 2025-03-10
 Added CNN explanation
 
+## 2025-03-12
+Added CNN explanation
+
