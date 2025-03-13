@@ -42,3 +42,6 @@ Added bias-variance tradeoff
 ## 2025-03-10
 Implemented object detection
 
+## 2025-03-13
+Added transfer learning notes
+
