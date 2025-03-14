@@ -48,3 +48,6 @@ Added bias-variance tradeoff
 ## 2025-03-06
 Added reinforcement learning basics
 
+## 2025-03-14
+Implemented Q-learning algorithm
+
