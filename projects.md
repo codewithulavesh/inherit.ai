@@ -66,3 +66,6 @@ Added CNN explanation
 ## 2025-03-12
 Added CNN explanation
 
+## 2025-03-15
+Updated RNN implementation
+
