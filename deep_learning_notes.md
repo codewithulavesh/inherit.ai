@@ -45,3 +45,6 @@ Implemented object detection
 ## 2025-03-13
 Added transfer learning notes
 
+## 2025-03-15
+Implemented random forest
+
