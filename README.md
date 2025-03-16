@@ -51,3 +51,6 @@ Added reinforcement learning basics
 ## 2025-03-14
 Implemented Q-learning algorithm
 
+## 2025-03-16
+Updated model evaluation metrics
+
