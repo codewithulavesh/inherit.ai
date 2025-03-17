@@ -48,3 +48,6 @@ Added transfer learning notes
 ## 2025-03-15
 Implemented random forest
 
+## 2025-03-17
+Implemented attention mechanism
+
