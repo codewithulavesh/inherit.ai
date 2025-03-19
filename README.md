@@ -54,3 +54,6 @@ Implemented Q-learning algorithm
 ## 2025-03-16
 Updated model evaluation metrics
 
+## 2025-03-19
+Implemented attention mechanism
+
