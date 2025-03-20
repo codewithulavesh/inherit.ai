@@ -69,3 +69,6 @@ Added CNN explanation
 ## 2025-03-15
 Updated RNN implementation
 
+## 2025-03-20
+Implemented attention mechanism
+
