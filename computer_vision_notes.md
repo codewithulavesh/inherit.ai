@@ -60,3 +60,6 @@ Implemented object detection
 ## 2025-03-08
 Added sentiment analysis notes
 
+## 2025-03-20
+Added feature engineering techniques
+
