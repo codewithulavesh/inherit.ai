@@ -51,3 +51,6 @@ Implemented random forest
 ## 2025-03-17
 Implemented attention mechanism
 
+## 2025-03-21
+Updated RNN implementation
+
