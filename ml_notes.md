@@ -42,3 +42,6 @@ Implemented object detection
 ## 2025-03-10
 Added deep learning optimizers
 
+## 2025-03-21
+Added transfer learning notes
+
