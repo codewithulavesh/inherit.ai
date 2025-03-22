@@ -45,3 +45,6 @@ Added deep learning optimizers
 ## 2025-03-21
 Added transfer learning notes
 
+## 2025-03-22
+Updated neural network architecture
+
