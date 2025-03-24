@@ -57,3 +57,6 @@ Updated model evaluation metrics
 ## 2025-03-19
 Implemented attention mechanism
 
+## 2025-03-24
+Implemented logistic regression
+
