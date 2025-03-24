@@ -45,3 +45,6 @@ Added CNN explanation
 ## 2025-03-11
 Implemented random forest
 
+## 2025-03-24
+Updated RNN implementation
+
