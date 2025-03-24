@@ -66,3 +66,6 @@ Added feature engineering techniques
 ## 2025-03-21
 Implemented object detection
 
+## 2025-03-24
+Added K-means clustering
+
