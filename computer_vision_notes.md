@@ -69,3 +69,6 @@ Implemented object detection
 ## 2025-03-24
 Added K-means clustering
 
+## 2025-03-25
+Implemented autoencoder
+
