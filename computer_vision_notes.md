@@ -78,3 +78,6 @@ Added ensemble methods
 ## 2025-03-27
 Added decision tree notes
 
+## 2025-03-27
+Added computer vision techniques
+
