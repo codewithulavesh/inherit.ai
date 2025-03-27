@@ -72,3 +72,6 @@ Added K-means clustering
 ## 2025-03-25
 Implemented autoencoder
 
+## 2025-03-27
+Added ensemble methods
+
