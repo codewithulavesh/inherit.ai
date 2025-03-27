@@ -75,3 +75,6 @@ Implemented autoencoder
 ## 2025-03-27
 Added ensemble methods
 
+## 2025-03-27
+Added decision tree notes
+
