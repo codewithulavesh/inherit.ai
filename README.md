@@ -60,3 +60,6 @@ Implemented attention mechanism
 ## 2025-03-24
 Implemented logistic regression
 
+## 2025-03-27
+Added decision tree notes
+
