@@ -48,3 +48,6 @@ Implemented random forest
 ## 2025-03-24
 Updated RNN implementation
 
+## 2025-03-27
+Added notes on supervised learning
+
