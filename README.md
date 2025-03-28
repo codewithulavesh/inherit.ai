@@ -66,3 +66,6 @@ Added decision tree notes
 ## 2025-03-27
 Implemented Q-learning algorithm
 
+## 2025-03-28
+Updated neural network architecture
+
