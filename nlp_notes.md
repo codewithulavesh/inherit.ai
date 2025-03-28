@@ -54,3 +54,6 @@ Added notes on supervised learning
 ## 2025-03-27
 Implemented random forest
 
+## 2025-03-28
+Added decision tree notes
+
