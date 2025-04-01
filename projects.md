@@ -75,3 +75,6 @@ Implemented attention mechanism
 ## 2025-03-28
 Added decision tree notes
 
+## 2025-04-01
+Updated cross-validation techniques
+
