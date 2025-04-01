@@ -51,3 +51,6 @@ Updated neural network architecture
 ## 2025-03-28
 Implemented Q-learning algorithm
 
+## 2025-04-01
+Updated image classification model
+
