@@ -72,3 +72,6 @@ Updated neural network architecture
 ## 2025-03-30
 Updated SVM implementation
 
+## 2025-04-03
+Implemented Q-learning algorithm
+
