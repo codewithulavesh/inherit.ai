@@ -75,3 +75,6 @@ Updated SVM implementation
 ## 2025-04-03
 Implemented Q-learning algorithm
 
+## 2025-04-03
+Implemented autoencoder
+
