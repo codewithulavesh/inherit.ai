@@ -87,3 +87,6 @@ Updated cross-validation techniques
 ## 2025-03-29
 Added deep learning optimizers
 
+## 2025-04-03
+Updated model evaluation metrics
+
