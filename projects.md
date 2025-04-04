@@ -78,3 +78,6 @@ Added decision tree notes
 ## 2025-04-01
 Updated cross-validation techniques
 
+## 2025-04-04
+Updated neural network architecture
+
