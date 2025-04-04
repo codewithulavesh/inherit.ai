@@ -54,3 +54,6 @@ Implemented Q-learning algorithm
 ## 2025-04-01
 Updated image classification model
 
+## 2025-04-04
+Added transfer learning notes
+
