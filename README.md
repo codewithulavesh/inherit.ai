@@ -78,3 +78,6 @@ Implemented Q-learning algorithm
 ## 2025-04-03
 Implemented autoencoder
 
+## 2025-04-05
+Implemented logistic regression
+
