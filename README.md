@@ -81,3 +81,6 @@ Implemented autoencoder
 ## 2025-04-05
 Implemented logistic regression
 
+## 2025-04-06
+Implemented object detection
+
