@@ -81,3 +81,6 @@ Updated cross-validation techniques
 ## 2025-04-04
 Updated neural network architecture
 
+## 2025-04-06
+Updated backpropagation notes
+
