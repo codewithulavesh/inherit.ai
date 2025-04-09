@@ -84,3 +84,6 @@ Implemented logistic regression
 ## 2025-04-06
 Implemented object detection
 
+## 2025-04-09
+Added NLP preprocessing techniques
+
