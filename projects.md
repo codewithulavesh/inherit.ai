@@ -84,3 +84,6 @@ Updated neural network architecture
 ## 2025-04-06
 Updated backpropagation notes
 
+## 2025-04-10
+Added computer vision techniques
+
