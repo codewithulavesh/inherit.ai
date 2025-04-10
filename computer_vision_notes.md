@@ -90,3 +90,6 @@ Added deep learning optimizers
 ## 2025-04-03
 Updated model evaluation metrics
 
+## 2025-04-10
+Implemented logistic regression
+
