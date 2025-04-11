@@ -93,3 +93,6 @@ Updated model evaluation metrics
 ## 2025-04-10
 Implemented logistic regression
 
+## 2025-04-11
+Updated image classification model
+
