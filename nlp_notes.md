@@ -57,3 +57,6 @@ Implemented random forest
 ## 2025-03-28
 Added decision tree notes
 
+## 2025-04-11
+Implemented attention mechanism
+
