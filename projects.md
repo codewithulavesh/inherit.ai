@@ -87,3 +87,6 @@ Updated backpropagation notes
 ## 2025-04-10
 Added computer vision techniques
 
+## 2025-04-12
+Added NLP preprocessing techniques
+
