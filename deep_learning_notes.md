@@ -54,3 +54,6 @@ Implemented attention mechanism
 ## 2025-03-21
 Updated RNN implementation
 
+## 2025-04-14
+Implemented object detection
+
