@@ -57,3 +57,6 @@ Updated RNN implementation
 ## 2025-04-14
 Implemented object detection
 
+## 2025-04-15
+Added feature engineering techniques
+
