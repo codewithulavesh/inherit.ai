@@ -60,3 +60,6 @@ Added decision tree notes
 ## 2025-04-11
 Implemented attention mechanism
 
+## 2025-04-16
+Added bias-variance tradeoff
+
