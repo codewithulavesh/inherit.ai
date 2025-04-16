@@ -60,3 +60,6 @@ Added transfer learning notes
 ## 2025-04-08
 Implemented Q-learning algorithm
 
+## 2025-04-16
+Added transfer learning notes
+
