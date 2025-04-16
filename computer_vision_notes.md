@@ -99,3 +99,6 @@ Updated image classification model
 ## 2025-04-13
 Updated image classification model
 
+## 2025-04-16
+Added transfer learning notes
+
