@@ -90,3 +90,6 @@ Added computer vision techniques
 ## 2025-04-12
 Added NLP preprocessing techniques
 
+## 2025-04-18
+Implemented object detection
+
