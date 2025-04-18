@@ -102,3 +102,6 @@ Updated image classification model
 ## 2025-04-16
 Added transfer learning notes
 
+## 2025-04-18
+Updated neural network architecture
+
