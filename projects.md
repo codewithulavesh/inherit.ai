@@ -93,3 +93,6 @@ Added NLP preprocessing techniques
 ## 2025-04-18
 Implemented object detection
 
+## 2025-04-18
+Implemented attention mechanism
+
