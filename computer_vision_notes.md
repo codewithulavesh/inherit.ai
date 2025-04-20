@@ -105,3 +105,6 @@ Added transfer learning notes
 ## 2025-04-18
 Updated neural network architecture
 
+## 2025-04-20
+Added transfer learning notes
+
