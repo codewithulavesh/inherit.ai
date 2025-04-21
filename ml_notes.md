@@ -66,3 +66,6 @@ Added transfer learning notes
 ## 2025-04-18
 Added ensemble methods
 
+## 2025-04-21
+Added deep learning optimizers
+
