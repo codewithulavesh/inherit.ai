@@ -90,3 +90,6 @@ Added NLP preprocessing techniques
 ## 2025-04-21
 Added K-means clustering
 
+## 2025-04-21
+Added transfer learning notes
+
