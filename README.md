@@ -87,3 +87,6 @@ Implemented object detection
 ## 2025-04-09
 Added NLP preprocessing techniques
 
+## 2025-04-21
+Added K-means clustering
+
