@@ -60,3 +60,6 @@ Implemented object detection
 ## 2025-04-15
 Added feature engineering techniques
 
+## 2025-04-21
+Added reinforcement learning basics
+
