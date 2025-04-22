@@ -66,3 +66,6 @@ Added bias-variance tradeoff
 ## 2025-04-17
 Updated neural network architecture
 
+## 2025-04-23
+Implemented random forest
+
