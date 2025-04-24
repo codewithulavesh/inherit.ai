@@ -69,3 +69,6 @@ Added ensemble methods
 ## 2025-04-21
 Added deep learning optimizers
 
+## 2025-04-24
+Implemented gradient descent algorithm
+
