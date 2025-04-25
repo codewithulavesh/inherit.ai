@@ -96,3 +96,6 @@ Implemented object detection
 ## 2025-04-18
 Implemented attention mechanism
 
+## 2025-04-25
+Updated model evaluation metrics
+
