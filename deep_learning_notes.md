@@ -63,3 +63,6 @@ Added feature engineering techniques
 ## 2025-04-21
 Added reinforcement learning basics
 
+## 2025-04-28
+Implemented autoencoder
+
