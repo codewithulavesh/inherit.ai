@@ -66,3 +66,6 @@ Added reinforcement learning basics
 ## 2025-04-28
 Implemented autoencoder
 
+## 2025-04-28
+Added transformer notes
+
