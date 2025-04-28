@@ -99,3 +99,6 @@ Implemented attention mechanism
 ## 2025-04-25
 Updated model evaluation metrics
 
+## 2025-04-28
+Implemented attention mechanism
+
