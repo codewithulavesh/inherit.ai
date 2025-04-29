@@ -69,3 +69,6 @@ Implemented autoencoder
 ## 2025-04-28
 Added transformer notes
 
+## 2025-04-29
+Updated SVM implementation
+
