@@ -111,3 +111,6 @@ Added transfer learning notes
 ## 2025-04-21
 Added deep learning optimizers
 
+## 2025-04-29
+Added reinforcement learning basics
+
