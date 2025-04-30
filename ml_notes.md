@@ -75,3 +75,6 @@ Implemented gradient descent algorithm
 ## 2025-04-25
 Updated SVM implementation
 
+## 2025-04-30
+Added bias-variance tradeoff
+
