@@ -114,3 +114,6 @@ Added deep learning optimizers
 ## 2025-04-29
 Added reinforcement learning basics
 
+## 2025-04-30
+Added notes on supervised learning
+
