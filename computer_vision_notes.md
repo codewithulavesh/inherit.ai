@@ -117,3 +117,6 @@ Added reinforcement learning basics
 ## 2025-04-30
 Added notes on supervised learning
 
+## 2025-05-01
+Implemented Q-learning algorithm
+
