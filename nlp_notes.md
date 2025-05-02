@@ -72,3 +72,6 @@ Implemented random forest
 ## 2025-04-28
 Updated RNN implementation
 
+## 2025-05-02
+Implemented gradient descent algorithm
+
