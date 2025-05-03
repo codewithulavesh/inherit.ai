@@ -105,3 +105,6 @@ Implemented attention mechanism
 ## 2025-04-29
 Implemented logistic regression
 
+## 2025-05-03
+Added sentiment analysis notes
+
