@@ -72,3 +72,6 @@ Added transformer notes
 ## 2025-04-29
 Updated SVM implementation
 
+## 2025-05-05
+Added reinforcement learning basics
+
