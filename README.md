@@ -96,3 +96,6 @@ Added transfer learning notes
 ## 2025-04-21
 Updated language model implementation
 
+## 2025-05-05
+Added sentiment analysis notes
+
