@@ -120,3 +120,6 @@ Added notes on supervised learning
 ## 2025-05-01
 Implemented Q-learning algorithm
 
+## 2025-05-06
+Implemented object detection
+
