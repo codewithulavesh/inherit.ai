@@ -108,3 +108,6 @@ Implemented logistic regression
 ## 2025-05-03
 Added sentiment analysis notes
 
+## 2025-05-07
+Added transfer learning notes
+
