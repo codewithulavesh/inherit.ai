@@ -75,3 +75,6 @@ Updated SVM implementation
 ## 2025-05-05
 Added reinforcement learning basics
 
+## 2025-05-07
+Updated image classification model
+
