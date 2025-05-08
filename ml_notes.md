@@ -78,3 +78,6 @@ Updated SVM implementation
 ## 2025-04-30
 Added bias-variance tradeoff
 
+## 2025-05-08
+Updated RNN implementation
+
