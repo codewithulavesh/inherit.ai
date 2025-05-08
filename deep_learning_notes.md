@@ -78,3 +78,6 @@ Added reinforcement learning basics
 ## 2025-05-07
 Updated image classification model
 
+## 2025-05-08
+Added sentiment analysis notes
+
