@@ -123,3 +123,6 @@ Implemented Q-learning algorithm
 ## 2025-05-06
 Implemented object detection
 
+## 2025-05-09
+Updated SVM implementation
+
