@@ -129,3 +129,6 @@ Updated SVM implementation
 ## 2025-05-12
 Updated model evaluation metrics
 
+## 2025-05-12
+Implemented random forest
+
