@@ -126,3 +126,6 @@ Implemented object detection
 ## 2025-05-09
 Updated SVM implementation
 
+## 2025-05-12
+Updated model evaluation metrics
+
