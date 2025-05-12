@@ -81,3 +81,6 @@ Added bias-variance tradeoff
 ## 2025-05-08
 Updated RNN implementation
 
+## 2025-05-12
+Added NLP preprocessing techniques
+
