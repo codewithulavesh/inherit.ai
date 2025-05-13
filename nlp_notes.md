@@ -81,3 +81,6 @@ Added sentiment analysis notes
 ## 2025-05-13
 Updated neural network architecture
 
+## 2025-05-13
+Added computer vision techniques
+
