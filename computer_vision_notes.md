@@ -132,3 +132,6 @@ Updated model evaluation metrics
 ## 2025-05-12
 Implemented random forest
 
+## 2025-05-13
+Added computer vision techniques
+
