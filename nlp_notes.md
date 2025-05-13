@@ -75,3 +75,6 @@ Updated RNN implementation
 ## 2025-05-02
 Implemented gradient descent algorithm
 
+## 2025-05-13
+Added sentiment analysis notes
+
