@@ -111,3 +111,6 @@ Added sentiment analysis notes
 ## 2025-05-07
 Added transfer learning notes
 
+## 2025-05-13
+Updated model evaluation metrics
+
