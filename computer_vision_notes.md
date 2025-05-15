@@ -138,3 +138,6 @@ Added computer vision techniques
 ## 2025-05-15
 Added decision tree notes
 
+## 2025-05-15
+Added computer vision techniques
+
