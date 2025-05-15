@@ -84,3 +84,6 @@ Updated RNN implementation
 ## 2025-05-12
 Added NLP preprocessing techniques
 
+## 2025-05-15
+Updated image classification model
+
