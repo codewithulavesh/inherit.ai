@@ -135,3 +135,6 @@ Implemented random forest
 ## 2025-05-13
 Added computer vision techniques
 
+## 2025-05-15
+Added decision tree notes
+
