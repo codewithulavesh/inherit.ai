@@ -84,3 +84,6 @@ Updated neural network architecture
 ## 2025-05-13
 Added computer vision techniques
 
+## 2025-05-16
+Implemented logistic regression
+
