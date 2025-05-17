@@ -114,3 +114,6 @@ Added transfer learning notes
 ## 2025-05-13
 Updated model evaluation metrics
 
+## 2025-05-17
+Updated neural network architecture
+
