@@ -102,3 +102,6 @@ Added sentiment analysis notes
 ## 2025-05-13
 Updated RNN implementation
 
+## 2025-05-19
+Added notes on supervised learning
+
