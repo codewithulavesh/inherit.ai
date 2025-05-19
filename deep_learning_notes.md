@@ -84,3 +84,6 @@ Added sentiment analysis notes
 ## 2025-05-19
 Added decision tree notes
 
+## 2025-05-19
+Updated image classification model
+
