@@ -87,3 +87,6 @@ Added decision tree notes
 ## 2025-05-19
 Updated image classification model
 
+## 2025-05-19
+Implemented autoencoder
+
