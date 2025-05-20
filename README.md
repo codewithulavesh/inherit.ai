@@ -105,3 +105,6 @@ Updated RNN implementation
 ## 2025-05-19
 Added notes on supervised learning
 
+## 2025-05-20
+Added ensemble methods
+
