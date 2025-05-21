@@ -90,3 +90,6 @@ Updated image classification model
 ## 2025-05-19
 Implemented autoencoder
 
+## 2025-05-21
+Implemented random forest
+
