@@ -108,3 +108,6 @@ Added notes on supervised learning
 ## 2025-05-20
 Added ensemble methods
 
+## 2025-05-22
+Added NLP preprocessing techniques
+
