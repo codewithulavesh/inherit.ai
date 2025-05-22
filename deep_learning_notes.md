@@ -93,3 +93,6 @@ Implemented autoencoder
 ## 2025-05-21
 Implemented random forest
 
+## 2025-05-23
+Implemented attention mechanism
+
