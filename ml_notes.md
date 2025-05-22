@@ -90,3 +90,6 @@ Updated image classification model
 ## 2025-05-16
 Updated language model implementation
 
+## 2025-05-22
+Added sentiment analysis notes
+
