@@ -87,3 +87,6 @@ Added computer vision techniques
 ## 2025-05-16
 Implemented logistic regression
 
+## 2025-05-24
+Added sentiment analysis notes
+
