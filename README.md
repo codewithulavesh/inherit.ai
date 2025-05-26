@@ -120,3 +120,6 @@ Added feature engineering techniques
 ## 2025-05-26
 Implemented autoencoder
 
+## 2025-05-26
+Updated SVM implementation
+
