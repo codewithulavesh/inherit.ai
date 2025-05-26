@@ -117,3 +117,6 @@ Updated model evaluation metrics
 ## 2025-05-17
 Updated neural network architecture
 
+## 2025-05-26
+Updated neural network architecture
+
