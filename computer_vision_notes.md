@@ -144,3 +144,6 @@ Added computer vision techniques
 ## 2025-05-23
 Added transfer learning notes
 
+## 2025-05-26
+Added transfer learning notes
+
