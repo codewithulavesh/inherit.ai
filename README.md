@@ -117,3 +117,6 @@ Updated language model implementation
 ## 2025-05-23
 Added feature engineering techniques
 
+## 2025-05-26
+Implemented autoencoder
+
