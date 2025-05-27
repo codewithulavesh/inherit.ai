@@ -96,3 +96,6 @@ Implemented random forest
 ## 2025-05-23
 Implemented attention mechanism
 
+## 2025-05-27
+Implemented Q-learning algorithm
+
