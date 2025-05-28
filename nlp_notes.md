@@ -90,3 +90,6 @@ Implemented logistic regression
 ## 2025-05-24
 Added sentiment analysis notes
 
+## 2025-05-28
+Updated language model implementation
+
