@@ -120,3 +120,6 @@ Updated neural network architecture
 ## 2025-05-26
 Updated neural network architecture
 
+## 2025-05-30
+Added sentiment analysis notes
+
