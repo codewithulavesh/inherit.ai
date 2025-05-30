@@ -93,3 +93,6 @@ Updated language model implementation
 ## 2025-05-22
 Added sentiment analysis notes
 
+## 2025-05-30
+Added reinforcement learning basics
+
