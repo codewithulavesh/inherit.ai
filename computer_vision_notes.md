@@ -150,3 +150,6 @@ Added transfer learning notes
 ## 2025-05-29
 Added computer vision techniques
 
+## 2025-05-30
+Added bias-variance tradeoff
+
