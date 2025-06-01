@@ -99,3 +99,6 @@ Added reinforcement learning basics
 ## 2025-05-30
 Added NLP preprocessing techniques
 
+## 2025-06-01
+Implemented gradient descent algorithm
+
