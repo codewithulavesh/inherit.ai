@@ -123,3 +123,6 @@ Implemented autoencoder
 ## 2025-05-26
 Updated SVM implementation
 
+## 2025-06-02
+Updated cross-validation techniques
+
