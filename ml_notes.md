@@ -102,3 +102,6 @@ Added NLP preprocessing techniques
 ## 2025-06-01
 Implemented gradient descent algorithm
 
+## 2025-06-02
+Implemented Q-learning algorithm
+
