@@ -102,3 +102,6 @@ Implemented Q-learning algorithm
 ## 2025-06-03
 Added computer vision techniques
 
+## 2025-06-04
+Added bias-variance tradeoff
+
