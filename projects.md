@@ -123,3 +123,6 @@ Updated neural network architecture
 ## 2025-05-30
 Added sentiment analysis notes
 
+## 2025-06-05
+Updated SVM implementation
+
