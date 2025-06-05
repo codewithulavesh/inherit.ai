@@ -156,3 +156,6 @@ Added bias-variance tradeoff
 ## 2025-06-04
 Updated neural network architecture
 
+## 2025-06-05
+Updated language model implementation
+
