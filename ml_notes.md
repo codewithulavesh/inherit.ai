@@ -105,3 +105,6 @@ Implemented gradient descent algorithm
 ## 2025-06-02
 Implemented Q-learning algorithm
 
+## 2025-06-06
+Updated neural network architecture
+
