@@ -108,3 +108,6 @@ Added bias-variance tradeoff
 ## 2025-06-05
 Added transformer notes
 
+## 2025-06-06
+Added ensemble methods
+
