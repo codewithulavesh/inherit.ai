@@ -111,3 +111,6 @@ Added transformer notes
 ## 2025-06-06
 Added ensemble methods
 
+## 2025-06-08
+Implemented random forest
+
