@@ -162,3 +162,6 @@ Updated language model implementation
 ## 2025-06-06
 Added NLP preprocessing techniques
 
+## 2025-06-09
+Added K-means clustering
+
