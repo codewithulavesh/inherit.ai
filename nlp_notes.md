@@ -99,3 +99,6 @@ Added NLP preprocessing techniques
 ## 2025-06-09
 Implemented Q-learning algorithm
 
+## 2025-06-10
+Implemented autoencoder
+
