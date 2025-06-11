@@ -102,3 +102,6 @@ Implemented Q-learning algorithm
 ## 2025-06-10
 Implemented autoencoder
 
+## 2025-06-11
+Updated neural network architecture
+
