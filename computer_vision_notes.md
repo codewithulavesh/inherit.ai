@@ -165,3 +165,6 @@ Added NLP preprocessing techniques
 ## 2025-06-09
 Added K-means clustering
 
+## 2025-06-12
+Added CNN explanation
+
