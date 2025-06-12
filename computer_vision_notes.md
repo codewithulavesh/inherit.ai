@@ -168,3 +168,6 @@ Added K-means clustering
 ## 2025-06-12
 Added CNN explanation
 
+## 2025-06-12
+Implemented gradient descent algorithm
+
