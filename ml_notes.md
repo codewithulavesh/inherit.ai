@@ -111,3 +111,6 @@ Updated neural network architecture
 ## 2025-06-12
 Implemented object detection
 
+## 2025-06-13
+Implemented gradient descent algorithm
+
