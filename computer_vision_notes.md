@@ -171,3 +171,6 @@ Added CNN explanation
 ## 2025-06-12
 Implemented gradient descent algorithm
 
+## 2025-06-15
+Implemented autoencoder
+
