@@ -174,3 +174,6 @@ Implemented gradient descent algorithm
 ## 2025-06-15
 Implemented autoencoder
 
+## 2025-06-15
+Added sentiment analysis notes
+
