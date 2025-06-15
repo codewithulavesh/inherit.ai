@@ -126,3 +126,6 @@ Added sentiment analysis notes
 ## 2025-06-05
 Updated SVM implementation
 
+## 2025-06-15
+Added ensemble methods
+
