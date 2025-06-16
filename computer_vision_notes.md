@@ -177,3 +177,6 @@ Implemented autoencoder
 ## 2025-06-15
 Added sentiment analysis notes
 
+## 2025-06-16
+Updated language model implementation
+
