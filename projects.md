@@ -129,3 +129,6 @@ Updated SVM implementation
 ## 2025-06-15
 Added ensemble methods
 
+## 2025-06-17
+Added notes on supervised learning
+
