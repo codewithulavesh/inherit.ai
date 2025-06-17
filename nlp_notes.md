@@ -111,3 +111,6 @@ Updated language model implementation
 ## 2025-06-17
 Implemented logistic regression
 
+## 2025-06-17
+Added ensemble methods
+
