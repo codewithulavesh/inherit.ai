@@ -114,3 +114,6 @@ Implemented object detection
 ## 2025-06-13
 Implemented gradient descent algorithm
 
+## 2025-06-20
+Added deep learning optimizers
+
