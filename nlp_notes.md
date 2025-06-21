@@ -120,3 +120,6 @@ Updated model evaluation metrics
 ## 2025-06-19
 Implemented random forest
 
+## 2025-06-21
+Updated RNN implementation
+
