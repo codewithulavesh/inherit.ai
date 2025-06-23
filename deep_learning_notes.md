@@ -114,3 +114,6 @@ Added ensemble methods
 ## 2025-06-08
 Implemented random forest
 
+## 2025-06-23
+Updated model evaluation metrics
+
