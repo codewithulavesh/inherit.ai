@@ -126,3 +126,6 @@ Updated SVM implementation
 ## 2025-06-02
 Updated cross-validation techniques
 
+## 2025-06-23
+Added bias-variance tradeoff
+
