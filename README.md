@@ -132,3 +132,6 @@ Added bias-variance tradeoff
 ## 2025-06-23
 Added transformer notes
 
+## 2025-06-23
+Added decision tree notes
+
