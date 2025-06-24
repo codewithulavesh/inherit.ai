@@ -123,3 +123,6 @@ Implemented random forest
 ## 2025-06-21
 Updated RNN implementation
 
+## 2025-06-24
+Updated neural network architecture
+
