@@ -135,3 +135,6 @@ Added transformer notes
 ## 2025-06-23
 Added decision tree notes
 
+## 2025-06-24
+Implemented logistic regression
+
