@@ -117,3 +117,6 @@ Implemented random forest
 ## 2025-06-23
 Updated model evaluation metrics
 
+## 2025-06-25
+Implemented logistic regression
+
