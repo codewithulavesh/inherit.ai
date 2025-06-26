@@ -138,3 +138,6 @@ Added decision tree notes
 ## 2025-06-24
 Implemented logistic regression
 
+## 2025-06-26
+Added bias-variance tradeoff
+
