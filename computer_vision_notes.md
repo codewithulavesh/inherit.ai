@@ -180,3 +180,6 @@ Added sentiment analysis notes
 ## 2025-06-16
 Updated language model implementation
 
+## 2025-06-26
+Added computer vision techniques
+
