@@ -120,3 +120,6 @@ Updated model evaluation metrics
 ## 2025-06-25
 Implemented logistic regression
 
+## 2025-06-26
+Added decision tree notes
+
