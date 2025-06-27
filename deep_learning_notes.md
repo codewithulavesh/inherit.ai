@@ -123,3 +123,6 @@ Implemented logistic regression
 ## 2025-06-26
 Added decision tree notes
 
+## 2025-06-27
+Updated RNN implementation
+
