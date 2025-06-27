@@ -183,3 +183,6 @@ Updated language model implementation
 ## 2025-06-26
 Added computer vision techniques
 
+## 2025-06-27
+Added notes on supervised learning
+
