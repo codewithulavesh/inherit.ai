@@ -117,3 +117,6 @@ Implemented gradient descent algorithm
 ## 2025-06-20
 Added deep learning optimizers
 
+## 2025-06-28
+Added K-means clustering
+
