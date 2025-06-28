@@ -126,3 +126,6 @@ Updated RNN implementation
 ## 2025-06-24
 Updated neural network architecture
 
+## 2025-06-28
+Updated language model implementation
+
