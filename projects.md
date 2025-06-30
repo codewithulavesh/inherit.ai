@@ -132,3 +132,6 @@ Added ensemble methods
 ## 2025-06-17
 Added notes on supervised learning
 
+## 2025-06-30
+Implemented logistic regression
+
