@@ -141,3 +141,6 @@ Implemented logistic regression
 ## 2025-06-26
 Added bias-variance tradeoff
 
+## 2025-06-30
+Updated SVM implementation
+
