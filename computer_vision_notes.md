@@ -186,3 +186,6 @@ Added computer vision techniques
 ## 2025-06-27
 Added notes on supervised learning
 
+## 2025-06-30
+Updated image classification model
+
