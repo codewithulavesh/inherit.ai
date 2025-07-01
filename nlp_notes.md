@@ -135,3 +135,6 @@ Implemented random forest
 ## 2025-06-30
 Added CNN explanation
 
+## 2025-07-01
+Implemented object detection
+
