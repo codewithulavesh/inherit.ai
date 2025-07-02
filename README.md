@@ -144,3 +144,6 @@ Added bias-variance tradeoff
 ## 2025-06-30
 Updated SVM implementation
 
+## 2025-07-02
+Updated neural network architecture
+
