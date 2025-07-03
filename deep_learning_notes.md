@@ -126,3 +126,6 @@ Added decision tree notes
 ## 2025-06-27
 Updated RNN implementation
 
+## 2025-07-03
+Updated model evaluation metrics
+
