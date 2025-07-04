@@ -120,3 +120,6 @@ Added deep learning optimizers
 ## 2025-06-28
 Added K-means clustering
 
+## 2025-07-04
+Added transformer notes
+
