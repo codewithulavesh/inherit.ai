@@ -141,3 +141,6 @@ Implemented object detection
 ## 2025-07-03
 Added transfer learning notes
 
+## 2025-07-08
+Implemented autoencoder
+
