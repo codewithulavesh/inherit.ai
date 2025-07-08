@@ -144,3 +144,6 @@ Added transfer learning notes
 ## 2025-07-08
 Implemented autoencoder
 
+## 2025-07-08
+Added bias-variance tradeoff
+
