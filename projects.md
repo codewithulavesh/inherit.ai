@@ -138,3 +138,6 @@ Implemented logistic regression
 ## 2025-07-01
 Added bias-variance tradeoff
 
+## 2025-07-08
+Added transfer learning notes
+
