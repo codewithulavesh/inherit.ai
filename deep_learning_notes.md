@@ -132,3 +132,6 @@ Updated model evaluation metrics
 ## 2025-07-04
 Updated RNN implementation
 
+## 2025-07-10
+Updated SVM implementation
+
