@@ -123,3 +123,6 @@ Added K-means clustering
 ## 2025-07-04
 Added transformer notes
 
+## 2025-07-11
+Added transfer learning notes
+
