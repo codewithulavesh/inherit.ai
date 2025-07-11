@@ -141,3 +141,6 @@ Added bias-variance tradeoff
 ## 2025-07-08
 Added transfer learning notes
 
+## 2025-07-11
+Implemented Q-learning algorithm
+
