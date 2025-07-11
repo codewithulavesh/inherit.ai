@@ -150,3 +150,6 @@ Updated neural network architecture
 ## 2025-07-03
 Added bias-variance tradeoff
 
+## 2025-07-11
+Added notes on supervised learning
+
