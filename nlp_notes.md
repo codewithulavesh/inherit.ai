@@ -147,3 +147,6 @@ Implemented autoencoder
 ## 2025-07-08
 Added bias-variance tradeoff
 
+## 2025-07-13
+Added decision tree notes
+
