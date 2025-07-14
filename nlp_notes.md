@@ -153,3 +153,6 @@ Added decision tree notes
 ## 2025-07-14
 Implemented Q-learning algorithm
 
+## 2025-07-14
+Added notes on supervised learning
+
