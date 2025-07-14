@@ -150,3 +150,6 @@ Added bias-variance tradeoff
 ## 2025-07-13
 Added decision tree notes
 
+## 2025-07-14
+Implemented Q-learning algorithm
+
