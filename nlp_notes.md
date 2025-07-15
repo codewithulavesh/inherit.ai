@@ -156,3 +156,6 @@ Implemented Q-learning algorithm
 ## 2025-07-14
 Added notes on supervised learning
 
+## 2025-07-15
+Updated backpropagation notes
+
