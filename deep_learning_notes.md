@@ -135,3 +135,6 @@ Updated RNN implementation
 ## 2025-07-10
 Updated SVM implementation
 
+## 2025-07-15
+Updated cross-validation techniques
+
