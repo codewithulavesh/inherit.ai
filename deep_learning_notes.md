@@ -138,3 +138,6 @@ Updated SVM implementation
 ## 2025-07-15
 Updated cross-validation techniques
 
+## 2025-07-16
+Implemented gradient descent algorithm
+
