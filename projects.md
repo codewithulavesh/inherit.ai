@@ -147,3 +147,6 @@ Implemented Q-learning algorithm
 ## 2025-07-11
 Updated neural network architecture
 
+## 2025-07-16
+Implemented object detection
+
