@@ -153,3 +153,6 @@ Implemented object detection
 ## 2025-07-17
 Added K-means clustering
 
+## 2025-07-17
+Updated language model implementation
+
