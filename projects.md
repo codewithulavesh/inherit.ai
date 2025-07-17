@@ -150,3 +150,6 @@ Updated neural network architecture
 ## 2025-07-16
 Implemented object detection
 
+## 2025-07-17
+Added K-means clustering
+
