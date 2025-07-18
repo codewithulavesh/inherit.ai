@@ -195,3 +195,6 @@ Implemented random forest
 ## 2025-07-12
 Updated language model implementation
 
+## 2025-07-18
+Added CNN explanation
+
