@@ -156,3 +156,6 @@ Added K-means clustering
 ## 2025-07-17
 Updated language model implementation
 
+## 2025-07-18
+Added GAN architecture
+
