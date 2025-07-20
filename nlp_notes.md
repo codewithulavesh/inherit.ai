@@ -159,3 +159,6 @@ Added notes on supervised learning
 ## 2025-07-15
 Updated backpropagation notes
 
+## 2025-07-20
+Added transformer notes
+
