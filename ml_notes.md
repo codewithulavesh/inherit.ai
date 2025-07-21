@@ -126,3 +126,6 @@ Added transformer notes
 ## 2025-07-11
 Added transfer learning notes
 
+## 2025-07-21
+Added GAN architecture
+
