@@ -198,3 +198,6 @@ Updated language model implementation
 ## 2025-07-18
 Added CNN explanation
 
+## 2025-07-21
+Added deep learning optimizers
+
