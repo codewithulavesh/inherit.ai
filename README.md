@@ -153,3 +153,6 @@ Added bias-variance tradeoff
 ## 2025-07-11
 Added notes on supervised learning
 
+## 2025-07-22
+Implemented logistic regression
+
