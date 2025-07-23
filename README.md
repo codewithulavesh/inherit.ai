@@ -156,3 +156,6 @@ Added notes on supervised learning
 ## 2025-07-22
 Implemented logistic regression
 
+## 2025-07-23
+Added CNN explanation
+
