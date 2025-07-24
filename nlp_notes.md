@@ -162,3 +162,6 @@ Updated backpropagation notes
 ## 2025-07-20
 Added transformer notes
 
+## 2025-07-24
+Added reinforcement learning basics
+
