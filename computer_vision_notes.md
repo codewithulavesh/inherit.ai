@@ -201,3 +201,6 @@ Added CNN explanation
 ## 2025-07-21
 Added deep learning optimizers
 
+## 2025-07-25
+Updated image classification model
+
