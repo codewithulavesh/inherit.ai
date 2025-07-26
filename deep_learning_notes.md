@@ -144,3 +144,6 @@ Implemented gradient descent algorithm
 ## 2025-07-25
 Updated SVM implementation
 
+## 2025-07-26
+Added transfer learning notes
+
