@@ -204,3 +204,6 @@ Added deep learning optimizers
 ## 2025-07-25
 Updated image classification model
 
+## 2025-07-26
+Implemented Q-learning algorithm
+
