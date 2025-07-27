@@ -129,3 +129,6 @@ Added transfer learning notes
 ## 2025-07-21
 Added GAN architecture
 
+## 2025-07-28
+Added GAN architecture
+
