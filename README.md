@@ -159,3 +159,6 @@ Implemented logistic regression
 ## 2025-07-23
 Added CNN explanation
 
+## 2025-07-29
+Updated cross-validation techniques
+
