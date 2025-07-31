@@ -147,3 +147,6 @@ Updated SVM implementation
 ## 2025-07-26
 Added transfer learning notes
 
+## 2025-07-31
+Implemented Q-learning algorithm
+
