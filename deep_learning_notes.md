@@ -150,3 +150,6 @@ Added transfer learning notes
 ## 2025-07-31
 Implemented Q-learning algorithm
 
+## 2025-08-01
+Implemented attention mechanism
+
