@@ -210,3 +210,6 @@ Implemented Q-learning algorithm
 ## 2025-07-27
 Implemented logistic regression
 
+## 2025-08-01
+Added sentiment analysis notes
+
