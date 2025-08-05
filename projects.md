@@ -162,3 +162,6 @@ Added GAN architecture
 ## 2025-07-21
 Implemented object detection
 
+## 2025-08-05
+Implemented attention mechanism
+
