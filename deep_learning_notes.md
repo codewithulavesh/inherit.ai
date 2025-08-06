@@ -153,3 +153,6 @@ Implemented Q-learning algorithm
 ## 2025-08-01
 Implemented attention mechanism
 
+## 2025-08-06
+Added ensemble methods
+
