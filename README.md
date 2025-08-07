@@ -165,3 +165,6 @@ Updated cross-validation techniques
 ## 2025-07-29
 Updated cross-validation techniques
 
+## 2025-08-07
+Implemented autoencoder
+
