@@ -174,3 +174,6 @@ Implemented logistic regression
 ## 2025-08-08
 Updated RNN implementation
 
+## 2025-08-09
+Updated backpropagation notes
+
