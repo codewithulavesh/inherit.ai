@@ -213,3 +213,6 @@ Implemented logistic regression
 ## 2025-08-01
 Added sentiment analysis notes
 
+## 2025-08-10
+Implemented object detection
+
