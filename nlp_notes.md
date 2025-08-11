@@ -168,3 +168,6 @@ Added reinforcement learning basics
 ## 2025-08-01
 Implemented autoencoder
 
+## 2025-08-11
+Added deep learning optimizers
+
