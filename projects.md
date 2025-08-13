@@ -177,3 +177,6 @@ Updated RNN implementation
 ## 2025-08-09
 Updated backpropagation notes
 
+## 2025-08-13
+Added deep learning optimizers
+
