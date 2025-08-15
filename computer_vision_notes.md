@@ -216,3 +216,6 @@ Added sentiment analysis notes
 ## 2025-08-10
 Implemented object detection
 
+## 2025-08-15
+Updated model evaluation metrics
+
