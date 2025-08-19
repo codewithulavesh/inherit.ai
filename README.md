@@ -168,3 +168,6 @@ Updated cross-validation techniques
 ## 2025-08-07
 Implemented autoencoder
 
+## 2025-08-19
+Added decision tree notes
+
