@@ -156,3 +156,6 @@ Implemented attention mechanism
 ## 2025-08-06
 Added ensemble methods
 
+## 2025-08-19
+Implemented gradient descent algorithm
+
