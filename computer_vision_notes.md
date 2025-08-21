@@ -219,3 +219,6 @@ Implemented object detection
 ## 2025-08-15
 Updated model evaluation metrics
 
+## 2025-08-21
+Added deep learning optimizers
+
