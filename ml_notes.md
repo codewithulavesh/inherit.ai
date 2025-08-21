@@ -138,3 +138,6 @@ Updated model evaluation metrics
 ## 2025-08-06
 Added GAN architecture
 
+## 2025-08-21
+Updated image classification model
+
