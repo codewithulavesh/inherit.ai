@@ -180,3 +180,6 @@ Updated backpropagation notes
 ## 2025-08-13
 Added deep learning optimizers
 
+## 2025-08-21
+Added K-means clustering
+
