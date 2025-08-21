@@ -159,3 +159,6 @@ Added ensemble methods
 ## 2025-08-19
 Implemented gradient descent algorithm
 
+## 2025-08-21
+Updated RNN implementation
+
