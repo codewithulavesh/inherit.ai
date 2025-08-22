@@ -141,3 +141,6 @@ Added GAN architecture
 ## 2025-08-21
 Updated image classification model
 
+## 2025-08-22
+Updated backpropagation notes
+
