@@ -171,3 +171,6 @@ Implemented autoencoder
 ## 2025-08-19
 Added decision tree notes
 
+## 2025-08-22
+Updated SVM implementation
+
