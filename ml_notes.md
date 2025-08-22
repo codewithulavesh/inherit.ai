@@ -144,3 +144,6 @@ Updated image classification model
 ## 2025-08-22
 Updated backpropagation notes
 
+## 2025-08-22
+Implemented object detection
+
