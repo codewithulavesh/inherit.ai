@@ -174,3 +174,6 @@ Added decision tree notes
 ## 2025-08-22
 Updated SVM implementation
 
+## 2025-08-24
+Added CNN explanation
+
