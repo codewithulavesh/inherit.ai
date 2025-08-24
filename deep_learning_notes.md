@@ -162,3 +162,6 @@ Implemented gradient descent algorithm
 ## 2025-08-21
 Updated RNN implementation
 
+## 2025-08-24
+Implemented attention mechanism
+
