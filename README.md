@@ -177,3 +177,6 @@ Updated SVM implementation
 ## 2025-08-24
 Added CNN explanation
 
+## 2025-08-25
+Added feature engineering techniques
+
