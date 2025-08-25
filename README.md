@@ -180,3 +180,6 @@ Added CNN explanation
 ## 2025-08-25
 Added feature engineering techniques
 
+## 2025-08-25
+Updated model evaluation metrics
+
