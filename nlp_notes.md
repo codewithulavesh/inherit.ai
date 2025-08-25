@@ -174,3 +174,6 @@ Added deep learning optimizers
 ## 2025-08-14
 Added transfer learning notes
 
+## 2025-08-25
+Added transfer learning notes
+
