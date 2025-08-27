@@ -222,3 +222,6 @@ Updated model evaluation metrics
 ## 2025-08-21
 Added deep learning optimizers
 
+## 2025-08-27
+Added bias-variance tradeoff
+
