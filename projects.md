@@ -183,3 +183,6 @@ Added deep learning optimizers
 ## 2025-08-21
 Added K-means clustering
 
+## 2025-08-28
+Implemented random forest
+
