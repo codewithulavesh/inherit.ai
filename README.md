@@ -183,3 +183,6 @@ Added feature engineering techniques
 ## 2025-08-25
 Updated model evaluation metrics
 
+## 2025-08-31
+Updated image classification model
+
