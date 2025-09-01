@@ -225,3 +225,6 @@ Added deep learning optimizers
 ## 2025-08-27
 Added bias-variance tradeoff
 
+## 2025-09-01
+Added transfer learning notes
+
