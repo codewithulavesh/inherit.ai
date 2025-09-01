@@ -168,3 +168,6 @@ Implemented attention mechanism
 ## 2025-09-02
 Implemented Q-learning algorithm
 
+## 2025-09-02
+Added transformer notes
+
