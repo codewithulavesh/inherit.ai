@@ -165,3 +165,6 @@ Updated RNN implementation
 ## 2025-08-24
 Implemented attention mechanism
 
+## 2025-09-02
+Implemented Q-learning algorithm
+
