@@ -186,3 +186,6 @@ Updated model evaluation metrics
 ## 2025-08-31
 Updated image classification model
 
+## 2025-09-03
+Updated backpropagation notes
+
