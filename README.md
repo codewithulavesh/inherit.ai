@@ -189,3 +189,6 @@ Updated image classification model
 ## 2025-09-03
 Updated backpropagation notes
 
+## 2025-09-04
+Added computer vision techniques
+
