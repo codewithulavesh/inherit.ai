@@ -183,3 +183,6 @@ Added CNN explanation
 ## 2025-09-04
 Implemented object detection
 
+## 2025-09-04
+Implemented attention mechanism
+
