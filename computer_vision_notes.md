@@ -228,3 +228,6 @@ Added bias-variance tradeoff
 ## 2025-09-01
 Added transfer learning notes
 
+## 2025-09-05
+Added reinforcement learning basics
+
