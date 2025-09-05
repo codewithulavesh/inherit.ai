@@ -186,3 +186,6 @@ Added K-means clustering
 ## 2025-08-28
 Implemented random forest
 
+## 2025-09-05
+Added sentiment analysis notes
+
