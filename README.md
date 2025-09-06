@@ -192,3 +192,6 @@ Updated backpropagation notes
 ## 2025-09-04
 Added computer vision techniques
 
+## 2025-09-06
+Added CNN explanation
+
