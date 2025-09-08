@@ -171,3 +171,6 @@ Implemented Q-learning algorithm
 ## 2025-09-02
 Added transformer notes
 
+## 2025-09-08
+Added transfer learning notes
+
