@@ -192,3 +192,6 @@ Added sentiment analysis notes
 ## 2025-09-09
 Added notes on supervised learning
 
+## 2025-09-09
+Added K-means clustering
+
