@@ -195,3 +195,6 @@ Added notes on supervised learning
 ## 2025-09-09
 Added K-means clustering
 
+## 2025-09-09
+Implemented attention mechanism
+
