@@ -147,3 +147,6 @@ Updated backpropagation notes
 ## 2025-08-22
 Implemented object detection
 
+## 2025-09-12
+Implemented logistic regression
+
