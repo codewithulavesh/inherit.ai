@@ -231,3 +231,6 @@ Added transfer learning notes
 ## 2025-09-05
 Added reinforcement learning basics
 
+## 2025-09-12
+Implemented gradient descent algorithm
+
