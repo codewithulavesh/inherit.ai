@@ -198,3 +198,6 @@ Added K-means clustering
 ## 2025-09-09
 Implemented attention mechanism
 
+## 2025-09-13
+Added ensemble methods
+
