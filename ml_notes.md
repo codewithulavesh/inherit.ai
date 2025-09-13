@@ -150,3 +150,6 @@ Implemented object detection
 ## 2025-09-12
 Implemented logistic regression
 
+## 2025-09-13
+Added CNN explanation
+
