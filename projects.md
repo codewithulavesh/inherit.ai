@@ -201,3 +201,6 @@ Implemented attention mechanism
 ## 2025-09-13
 Added ensemble methods
 
+## 2025-09-15
+Implemented logistic regression
+
