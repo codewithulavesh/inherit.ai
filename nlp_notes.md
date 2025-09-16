@@ -192,3 +192,6 @@ Implemented attention mechanism
 ## 2025-09-09
 Added reinforcement learning basics
 
+## 2025-09-17
+Implemented gradient descent algorithm
+
