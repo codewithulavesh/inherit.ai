@@ -177,3 +177,6 @@ Added transfer learning notes
 ## 2025-09-10
 Implemented logistic regression
 
+## 2025-09-16
+Implemented attention mechanism
+
