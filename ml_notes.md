@@ -153,3 +153,6 @@ Implemented logistic regression
 ## 2025-09-13
 Added CNN explanation
 
+## 2025-09-16
+Updated SVM implementation
+
