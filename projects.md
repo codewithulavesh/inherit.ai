@@ -204,3 +204,6 @@ Added ensemble methods
 ## 2025-09-15
 Implemented logistic regression
 
+## 2025-09-16
+Updated cross-validation techniques
+
