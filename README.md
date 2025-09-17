@@ -195,3 +195,6 @@ Added computer vision techniques
 ## 2025-09-06
 Added CNN explanation
 
+## 2025-09-17
+Added NLP preprocessing techniques
+
