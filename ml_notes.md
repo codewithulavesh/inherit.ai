@@ -156,3 +156,6 @@ Added CNN explanation
 ## 2025-09-16
 Updated SVM implementation
 
+## 2025-09-18
+Implemented Q-learning algorithm
+
