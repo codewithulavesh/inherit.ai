@@ -180,3 +180,6 @@ Implemented logistic regression
 ## 2025-09-16
 Implemented attention mechanism
 
+## 2025-09-18
+Updated RNN implementation
+
