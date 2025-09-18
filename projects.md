@@ -207,3 +207,6 @@ Implemented logistic regression
 ## 2025-09-16
 Updated cross-validation techniques
 
+## 2025-09-18
+Added sentiment analysis notes
+
