@@ -183,3 +183,6 @@ Implemented attention mechanism
 ## 2025-09-18
 Updated RNN implementation
 
+## 2025-09-19
+Added bias-variance tradeoff
+
