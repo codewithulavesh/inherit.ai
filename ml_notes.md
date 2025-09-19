@@ -159,3 +159,6 @@ Updated SVM implementation
 ## 2025-09-18
 Implemented Q-learning algorithm
 
+## 2025-09-19
+Updated SVM implementation
+
