@@ -189,3 +189,6 @@ Added bias-variance tradeoff
 ## 2025-09-19
 Implemented object detection
 
+## 2025-09-19
+Updated SVM implementation
+
