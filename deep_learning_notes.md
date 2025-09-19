@@ -186,3 +186,6 @@ Updated RNN implementation
 ## 2025-09-19
 Added bias-variance tradeoff
 
+## 2025-09-19
+Implemented object detection
+
