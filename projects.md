@@ -210,3 +210,6 @@ Updated cross-validation techniques
 ## 2025-09-18
 Added sentiment analysis notes
 
+## 2025-09-20
+Implemented gradient descent algorithm
+
