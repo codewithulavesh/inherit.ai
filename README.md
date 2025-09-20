@@ -198,3 +198,6 @@ Added CNN explanation
 ## 2025-09-17
 Added NLP preprocessing techniques
 
+## 2025-09-20
+Updated RNN implementation
+
