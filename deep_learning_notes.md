@@ -195,3 +195,6 @@ Updated SVM implementation
 ## 2025-09-22
 Implemented object detection
 
+## 2025-09-22
+Added CNN explanation
+
