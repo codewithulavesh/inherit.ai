@@ -198,3 +198,6 @@ Implemented object detection
 ## 2025-09-22
 Added CNN explanation
 
+## 2025-09-22
+Added decision tree notes
+
