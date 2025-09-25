@@ -201,3 +201,6 @@ Added CNN explanation
 ## 2025-09-22
 Added decision tree notes
 
+## 2025-09-25
+Updated cross-validation techniques
+
