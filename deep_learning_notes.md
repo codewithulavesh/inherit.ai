@@ -204,3 +204,6 @@ Added decision tree notes
 ## 2025-09-25
 Updated cross-validation techniques
 
+## 2025-09-26
+Implemented gradient descent algorithm
+
