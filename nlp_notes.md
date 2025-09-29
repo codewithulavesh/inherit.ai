@@ -195,3 +195,6 @@ Added reinforcement learning basics
 ## 2025-09-17
 Implemented gradient descent algorithm
 
+## 2025-09-29
+Updated cross-validation techniques
+
