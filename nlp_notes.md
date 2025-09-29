@@ -198,3 +198,6 @@ Implemented gradient descent algorithm
 ## 2025-09-29
 Updated cross-validation techniques
 
+## 2025-09-29
+Added notes on supervised learning
+
