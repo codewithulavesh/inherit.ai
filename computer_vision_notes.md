@@ -234,3 +234,6 @@ Added reinforcement learning basics
 ## 2025-09-12
 Implemented gradient descent algorithm
 
+## 2025-09-29
+Updated model evaluation metrics
+
