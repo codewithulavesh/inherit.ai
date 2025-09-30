@@ -213,3 +213,6 @@ Added sentiment analysis notes
 ## 2025-09-20
 Implemented gradient descent algorithm
 
+## 2025-09-30
+Updated language model implementation
+
