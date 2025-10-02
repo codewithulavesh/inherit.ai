@@ -207,3 +207,6 @@ Updated cross-validation techniques
 ## 2025-09-26
 Implemented gradient descent algorithm
 
+## 2025-10-03
+Implemented Q-learning algorithm
+
