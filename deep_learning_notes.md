@@ -210,3 +210,6 @@ Implemented gradient descent algorithm
 ## 2025-10-03
 Implemented Q-learning algorithm
 
+## 2025-10-05
+Implemented random forest
+
