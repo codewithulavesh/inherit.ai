@@ -246,3 +246,6 @@ Implemented object detection
 ## 2025-09-29
 Updated neural network architecture
 
+## 2025-10-06
+Updated RNN implementation
+
