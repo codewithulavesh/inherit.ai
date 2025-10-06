@@ -201,3 +201,6 @@ Added NLP preprocessing techniques
 ## 2025-09-20
 Updated RNN implementation
 
+## 2025-10-06
+Added transfer learning notes
+
