@@ -216,3 +216,6 @@ Implemented random forest
 ## 2025-10-07
 Added GAN architecture
 
+## 2025-10-07
+Updated image classification model
+
