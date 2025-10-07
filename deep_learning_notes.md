@@ -213,3 +213,6 @@ Implemented Q-learning algorithm
 ## 2025-10-05
 Implemented random forest
 
+## 2025-10-07
+Added GAN architecture
+
