@@ -219,3 +219,6 @@ Added GAN architecture
 ## 2025-10-07
 Updated image classification model
 
+## 2025-10-07
+Added CNN explanation
+
