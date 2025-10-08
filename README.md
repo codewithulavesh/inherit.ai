@@ -204,3 +204,6 @@ Updated RNN implementation
 ## 2025-10-06
 Added transfer learning notes
 
+## 2025-10-08
+Added bias-variance tradeoff
+
