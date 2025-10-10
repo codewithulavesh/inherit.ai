@@ -207,3 +207,6 @@ Added transfer learning notes
 ## 2025-10-08
 Added bias-variance tradeoff
 
+## 2025-10-10
+Added sentiment analysis notes
+
