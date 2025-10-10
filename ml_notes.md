@@ -165,3 +165,6 @@ Updated SVM implementation
 ## 2025-10-10
 Implemented autoencoder
 
+## 2025-10-10
+Added reinforcement learning basics
+
