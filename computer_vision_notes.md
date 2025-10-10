@@ -249,3 +249,6 @@ Updated neural network architecture
 ## 2025-10-06
 Updated RNN implementation
 
+## 2025-10-10
+Added GAN architecture
+
