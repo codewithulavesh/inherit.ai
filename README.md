@@ -210,3 +210,6 @@ Added bias-variance tradeoff
 ## 2025-10-10
 Added sentiment analysis notes
 
+## 2025-10-11
+Implemented object detection
+
