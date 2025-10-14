@@ -222,3 +222,6 @@ Updated image classification model
 ## 2025-10-07
 Added CNN explanation
 
+## 2025-10-14
+Implemented Q-learning algorithm
+
