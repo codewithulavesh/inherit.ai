@@ -225,3 +225,6 @@ Added CNN explanation
 ## 2025-10-14
 Implemented Q-learning algorithm
 
+## 2025-10-14
+Added transfer learning notes
+
