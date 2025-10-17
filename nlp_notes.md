@@ -204,3 +204,6 @@ Added notes on supervised learning
 ## 2025-10-13
 Added transfer learning notes
 
+## 2025-10-17
+Added deep learning optimizers
+
