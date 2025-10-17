@@ -258,3 +258,6 @@ Added GAN architecture
 ## 2025-10-11
 Added sentiment analysis notes
 
+## 2025-10-17
+Updated image classification model
+
