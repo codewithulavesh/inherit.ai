@@ -207,3 +207,6 @@ Added transfer learning notes
 ## 2025-10-17
 Added deep learning optimizers
 
+## 2025-10-19
+Added computer vision techniques
+
