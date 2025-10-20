@@ -210,3 +210,6 @@ Added deep learning optimizers
 ## 2025-10-19
 Added computer vision techniques
 
+## 2025-10-20
+Added transformer notes
+
