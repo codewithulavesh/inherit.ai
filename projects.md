@@ -225,3 +225,6 @@ Updated model evaluation metrics
 ## 2025-10-09
 Added sentiment analysis notes
 
+## 2025-10-20
+Added reinforcement learning basics
+
