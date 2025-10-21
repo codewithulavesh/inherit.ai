@@ -228,3 +228,6 @@ Implemented Q-learning algorithm
 ## 2025-10-14
 Added transfer learning notes
 
+## 2025-10-21
+Implemented gradient descent algorithm
+
