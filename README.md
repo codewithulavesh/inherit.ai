@@ -216,3 +216,6 @@ Implemented object detection
 ## 2025-10-20
 Updated cross-validation techniques
 
+## 2025-10-21
+Added sentiment analysis notes
+
