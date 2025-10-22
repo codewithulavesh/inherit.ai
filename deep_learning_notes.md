@@ -231,3 +231,6 @@ Added transfer learning notes
 ## 2025-10-21
 Implemented gradient descent algorithm
 
+## 2025-10-22
+Updated model evaluation metrics
+
