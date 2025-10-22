@@ -228,3 +228,6 @@ Added sentiment analysis notes
 ## 2025-10-20
 Added reinforcement learning basics
 
+## 2025-10-22
+Added notes on supervised learning
+
