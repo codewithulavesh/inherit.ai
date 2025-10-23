@@ -231,3 +231,6 @@ Added reinforcement learning basics
 ## 2025-10-22
 Added notes on supervised learning
 
+## 2025-10-23
+Added transfer learning notes
+
