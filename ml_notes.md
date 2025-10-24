@@ -171,3 +171,6 @@ Added reinforcement learning basics
 ## 2025-10-22
 Added transformer notes
 
+## 2025-10-24
+Added sentiment analysis notes
+
