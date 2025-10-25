@@ -234,3 +234,6 @@ Added notes on supervised learning
 ## 2025-10-23
 Added transfer learning notes
 
+## 2025-10-25
+Updated cross-validation techniques
+
