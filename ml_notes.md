@@ -174,3 +174,6 @@ Added transformer notes
 ## 2025-10-24
 Added sentiment analysis notes
 
+## 2025-10-25
+Updated cross-validation techniques
+
