@@ -234,3 +234,6 @@ Implemented gradient descent algorithm
 ## 2025-10-22
 Updated model evaluation metrics
 
+## 2025-10-26
+Added deep learning optimizers
+
