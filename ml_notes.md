@@ -180,3 +180,6 @@ Updated cross-validation techniques
 ## 2025-10-27
 Implemented gradient descent algorithm
 
+## 2025-10-27
+Implemented logistic regression
+
