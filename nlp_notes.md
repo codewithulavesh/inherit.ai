@@ -213,3 +213,6 @@ Added computer vision techniques
 ## 2025-10-20
 Added transformer notes
 
+## 2025-10-27
+Implemented logistic regression
+
