@@ -183,3 +183,6 @@ Implemented gradient descent algorithm
 ## 2025-10-27
 Implemented logistic regression
 
+## 2025-10-28
+Updated language model implementation
+
