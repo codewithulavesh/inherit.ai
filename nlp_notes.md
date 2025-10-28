@@ -216,3 +216,6 @@ Added transformer notes
 ## 2025-10-27
 Implemented logistic regression
 
+## 2025-10-28
+Added transfer learning notes
+
