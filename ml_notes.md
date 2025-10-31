@@ -186,3 +186,6 @@ Implemented logistic regression
 ## 2025-10-28
 Updated language model implementation
 
+## 2025-10-31
+Added deep learning optimizers
+
