@@ -264,3 +264,6 @@ Updated image classification model
 ## 2025-10-20
 Updated neural network architecture
 
+## 2025-11-02
+Added GAN architecture
+
