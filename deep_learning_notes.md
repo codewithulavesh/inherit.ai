@@ -237,3 +237,6 @@ Updated model evaluation metrics
 ## 2025-10-26
 Added deep learning optimizers
 
+## 2025-11-02
+Added NLP preprocessing techniques
+
