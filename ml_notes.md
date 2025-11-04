@@ -192,3 +192,6 @@ Added deep learning optimizers
 ## 2025-10-31
 Added sentiment analysis notes
 
+## 2025-11-04
+Updated model evaluation metrics
+
