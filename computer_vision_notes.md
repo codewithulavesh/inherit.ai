@@ -267,3 +267,6 @@ Updated neural network architecture
 ## 2025-11-02
 Added GAN architecture
 
+## 2025-11-06
+Added transfer learning notes
+
