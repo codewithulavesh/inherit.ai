@@ -270,3 +270,6 @@ Added GAN architecture
 ## 2025-11-06
 Added transfer learning notes
 
+## 2025-11-07
+Added NLP preprocessing techniques
+
