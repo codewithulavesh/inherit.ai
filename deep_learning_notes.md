@@ -240,3 +240,6 @@ Added deep learning optimizers
 ## 2025-11-02
 Added NLP preprocessing techniques
 
+## 2025-11-09
+Implemented logistic regression
+
