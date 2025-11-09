@@ -222,3 +222,6 @@ Added sentiment analysis notes
 ## 2025-11-01
 Added transformer notes
 
+## 2025-11-09
+Added sentiment analysis notes
+
