@@ -198,3 +198,6 @@ Updated model evaluation metrics
 ## 2025-11-07
 Implemented gradient descent algorithm
 
+## 2025-11-11
+Updated RNN implementation
+
