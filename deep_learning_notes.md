@@ -243,3 +243,6 @@ Added NLP preprocessing techniques
 ## 2025-11-09
 Implemented logistic regression
 
+## 2025-11-11
+Added CNN explanation
+
