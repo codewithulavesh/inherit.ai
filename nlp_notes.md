@@ -231,3 +231,6 @@ Implemented random forest
 ## 2025-11-10
 Implemented Q-learning algorithm
 
+## 2025-11-11
+Implemented Q-learning algorithm
+
