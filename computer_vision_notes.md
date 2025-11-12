@@ -273,3 +273,6 @@ Added transfer learning notes
 ## 2025-11-07
 Added NLP preprocessing techniques
 
+## 2025-11-12
+Updated cross-validation techniques
+
