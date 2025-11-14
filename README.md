@@ -225,3 +225,6 @@ Added transformer notes
 ## 2025-11-09
 Added sentiment analysis notes
 
+## 2025-11-14
+Implemented gradient descent algorithm
+
