@@ -282,3 +282,6 @@ Updated language model implementation
 ## 2025-11-15
 Added GAN architecture
 
+## 2025-11-15
+Updated RNN implementation
+
