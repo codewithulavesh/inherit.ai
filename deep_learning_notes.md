@@ -246,3 +246,6 @@ Implemented logistic regression
 ## 2025-11-11
 Added CNN explanation
 
+## 2025-11-17
+Added feature engineering techniques
+
