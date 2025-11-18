@@ -249,3 +249,6 @@ Added CNN explanation
 ## 2025-11-17
 Added feature engineering techniques
 
+## 2025-11-18
+Updated backpropagation notes
+
