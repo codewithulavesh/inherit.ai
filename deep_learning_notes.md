@@ -252,3 +252,6 @@ Added feature engineering techniques
 ## 2025-11-18
 Updated backpropagation notes
 
+## 2025-11-20
+Added NLP preprocessing techniques
+
