@@ -240,3 +240,6 @@ Implemented logistic regression
 ## 2025-11-18
 Added feature engineering techniques
 
+## 2025-11-19
+Implemented Q-learning algorithm
+
