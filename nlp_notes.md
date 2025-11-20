@@ -246,3 +246,6 @@ Implemented Q-learning algorithm
 ## 2025-11-20
 Updated cross-validation techniques
 
+## 2025-11-20
+Added computer vision techniques
+
