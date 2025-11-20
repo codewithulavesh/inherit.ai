@@ -243,3 +243,6 @@ Added feature engineering techniques
 ## 2025-11-19
 Implemented Q-learning algorithm
 
+## 2025-11-20
+Updated cross-validation techniques
+
