@@ -255,3 +255,6 @@ Updated backpropagation notes
 ## 2025-11-20
 Added NLP preprocessing techniques
 
+## 2025-11-23
+Updated cross-validation techniques
+
