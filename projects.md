@@ -252,3 +252,6 @@ Updated image classification model
 ## 2025-11-21
 Updated SVM implementation
 
+## 2025-11-24
+Added feature engineering techniques
+
