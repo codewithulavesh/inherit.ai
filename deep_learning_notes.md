@@ -258,3 +258,6 @@ Added NLP preprocessing techniques
 ## 2025-11-23
 Updated cross-validation techniques
 
+## 2025-11-24
+Updated image classification model
+
