@@ -252,3 +252,6 @@ Added computer vision techniques
 ## 2025-11-24
 Updated model evaluation metrics
 
+## 2025-11-24
+Updated backpropagation notes
+
