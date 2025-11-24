@@ -249,3 +249,6 @@ Updated cross-validation techniques
 ## 2025-11-20
 Added computer vision techniques
 
+## 2025-11-24
+Updated model evaluation metrics
+
