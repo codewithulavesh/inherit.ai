@@ -228,3 +228,6 @@ Added sentiment analysis notes
 ## 2025-11-14
 Implemented gradient descent algorithm
 
+## 2025-11-24
+Implemented attention mechanism
+
