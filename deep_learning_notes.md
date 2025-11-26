@@ -261,3 +261,6 @@ Updated cross-validation techniques
 ## 2025-11-24
 Updated image classification model
 
+## 2025-11-26
+Added CNN explanation
+
