@@ -264,3 +264,6 @@ Updated image classification model
 ## 2025-11-26
 Added CNN explanation
 
+## 2025-11-27
+Implemented random forest
+
