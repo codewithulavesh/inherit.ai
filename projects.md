@@ -255,3 +255,6 @@ Updated SVM implementation
 ## 2025-11-24
 Added feature engineering techniques
 
+## 2025-11-27
+Implemented attention mechanism
+
