@@ -267,3 +267,6 @@ Added CNN explanation
 ## 2025-11-27
 Implemented random forest
 
+## 2025-11-28
+Updated SVM implementation
+
