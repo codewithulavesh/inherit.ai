@@ -231,3 +231,6 @@ Implemented gradient descent algorithm
 ## 2025-11-24
 Implemented attention mechanism
 
+## 2025-11-28
+Updated model evaluation metrics
+
