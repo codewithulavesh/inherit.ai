@@ -258,3 +258,6 @@ Added feature engineering techniques
 ## 2025-11-27
 Implemented attention mechanism
 
+## 2025-11-28
+Updated backpropagation notes
+
