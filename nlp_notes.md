@@ -255,3 +255,6 @@ Updated model evaluation metrics
 ## 2025-11-24
 Updated backpropagation notes
 
+## 2025-12-01
+Updated language model implementation
+
