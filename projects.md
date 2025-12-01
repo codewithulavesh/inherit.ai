@@ -261,3 +261,6 @@ Implemented attention mechanism
 ## 2025-11-28
 Updated backpropagation notes
 
+## 2025-12-01
+Updated cross-validation techniques
+
