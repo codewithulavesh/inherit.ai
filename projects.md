@@ -264,3 +264,6 @@ Updated backpropagation notes
 ## 2025-12-01
 Updated cross-validation techniques
 
+## 2025-12-01
+Implemented gradient descent algorithm
+
