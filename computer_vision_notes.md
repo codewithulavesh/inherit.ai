@@ -288,3 +288,6 @@ Updated RNN implementation
 ## 2025-11-21
 Implemented Q-learning algorithm
 
+## 2025-12-02
+Added GAN architecture
+
