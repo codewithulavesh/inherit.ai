@@ -237,3 +237,6 @@ Updated model evaluation metrics
 ## 2025-12-02
 Updated neural network architecture
 
+## 2025-12-02
+Implemented logistic regression
+
