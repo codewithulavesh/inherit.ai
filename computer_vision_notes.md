@@ -291,3 +291,6 @@ Implemented Q-learning algorithm
 ## 2025-12-02
 Added GAN architecture
 
+## 2025-12-05
+Added bias-variance tradeoff
+
