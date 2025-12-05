@@ -270,3 +270,6 @@ Implemented random forest
 ## 2025-11-28
 Updated SVM implementation
 
+## 2025-12-05
+Added bias-variance tradeoff
+
