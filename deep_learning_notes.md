@@ -273,3 +273,6 @@ Updated SVM implementation
 ## 2025-12-05
 Added bias-variance tradeoff
 
+## 2025-12-05
+Added transformer notes
+
