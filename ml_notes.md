@@ -204,3 +204,6 @@ Updated RNN implementation
 ## 2025-12-03
 Added sentiment analysis notes
 
+## 2025-12-05
+Added deep learning optimizers
+
