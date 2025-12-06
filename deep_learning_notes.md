@@ -276,3 +276,6 @@ Added bias-variance tradeoff
 ## 2025-12-05
 Added transformer notes
 
+## 2025-12-06
+Implemented gradient descent algorithm
+
