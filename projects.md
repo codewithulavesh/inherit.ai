@@ -273,3 +273,6 @@ Updated cross-validation techniques
 ## 2025-12-05
 Implemented logistic regression
 
+## 2025-12-08
+Updated backpropagation notes
+
