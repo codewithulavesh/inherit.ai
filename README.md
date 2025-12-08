@@ -240,3 +240,6 @@ Updated neural network architecture
 ## 2025-12-02
 Implemented logistic regression
 
+## 2025-12-08
+Added transformer notes
+
