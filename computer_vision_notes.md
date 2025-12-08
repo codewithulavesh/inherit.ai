@@ -294,3 +294,6 @@ Added GAN architecture
 ## 2025-12-05
 Added bias-variance tradeoff
 
+## 2025-12-08
+Added NLP preprocessing techniques
+
