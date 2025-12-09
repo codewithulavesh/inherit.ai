@@ -297,3 +297,6 @@ Added bias-variance tradeoff
 ## 2025-12-08
 Added NLP preprocessing techniques
 
+## 2025-12-09
+Added deep learning optimizers
+
