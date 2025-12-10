@@ -261,3 +261,6 @@ Updated language model implementation
 ## 2025-12-04
 Implemented random forest
 
+## 2025-12-10
+Updated model evaluation metrics
+
