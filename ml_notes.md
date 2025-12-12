@@ -210,3 +210,6 @@ Added deep learning optimizers
 ## 2025-12-11
 Updated backpropagation notes
 
+## 2025-12-12
+Added GAN architecture
+
