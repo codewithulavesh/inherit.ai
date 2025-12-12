@@ -243,3 +243,6 @@ Implemented logistic regression
 ## 2025-12-08
 Added transformer notes
 
+## 2025-12-12
+Implemented logistic regression
+
