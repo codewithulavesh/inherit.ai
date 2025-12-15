@@ -213,3 +213,6 @@ Updated backpropagation notes
 ## 2025-12-12
 Added GAN architecture
 
+## 2025-12-15
+Implemented autoencoder
+
