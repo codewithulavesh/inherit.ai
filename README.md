@@ -249,3 +249,6 @@ Implemented logistic regression
 ## 2025-12-12
 Added transformer notes
 
+## 2025-12-15
+Implemented object detection
+
