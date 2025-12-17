@@ -303,3 +303,6 @@ Added deep learning optimizers
 ## 2025-12-12
 Added bias-variance tradeoff
 
+## 2025-12-17
+Added feature engineering techniques
+
