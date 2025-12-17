@@ -252,3 +252,6 @@ Added transformer notes
 ## 2025-12-15
 Implemented object detection
 
+## 2025-12-17
+Added transfer learning notes
+
