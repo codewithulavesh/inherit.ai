@@ -216,3 +216,6 @@ Added GAN architecture
 ## 2025-12-15
 Implemented autoencoder
 
+## 2025-12-18
+Added notes on supervised learning
+
