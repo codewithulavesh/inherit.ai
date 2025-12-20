@@ -219,3 +219,6 @@ Implemented autoencoder
 ## 2025-12-18
 Added notes on supervised learning
 
+## 2025-12-20
+Updated SVM implementation
+
