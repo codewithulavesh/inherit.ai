@@ -222,3 +222,6 @@ Added notes on supervised learning
 ## 2025-12-20
 Updated SVM implementation
 
+## 2025-12-21
+Updated image classification model
+
