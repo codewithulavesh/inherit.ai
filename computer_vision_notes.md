@@ -306,3 +306,6 @@ Added bias-variance tradeoff
 ## 2025-12-17
 Added feature engineering techniques
 
+## 2025-12-22
+Added transfer learning notes
+
