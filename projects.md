@@ -276,3 +276,6 @@ Implemented logistic regression
 ## 2025-12-08
 Updated backpropagation notes
 
+## 2025-12-23
+Added CNN explanation
+
