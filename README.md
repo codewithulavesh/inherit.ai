@@ -255,3 +255,6 @@ Implemented object detection
 ## 2025-12-17
 Added transfer learning notes
 
+## 2025-12-23
+Implemented Q-learning algorithm
+
