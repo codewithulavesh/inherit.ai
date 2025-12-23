@@ -228,3 +228,6 @@ Updated image classification model
 ## 2025-12-21
 Added decision tree notes
 
+## 2025-12-23
+Implemented logistic regression
+
