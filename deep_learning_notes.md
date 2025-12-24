@@ -279,3 +279,6 @@ Added transformer notes
 ## 2025-12-06
 Implemented gradient descent algorithm
 
+## 2025-12-24
+Added CNN explanation
+
