@@ -279,3 +279,6 @@ Updated backpropagation notes
 ## 2025-12-23
 Added CNN explanation
 
+## 2025-12-25
+Added transfer learning notes
+
