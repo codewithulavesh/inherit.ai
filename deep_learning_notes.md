@@ -282,3 +282,6 @@ Implemented gradient descent algorithm
 ## 2025-12-24
 Added CNN explanation
 
+## 2025-12-26
+Updated image classification model
+
