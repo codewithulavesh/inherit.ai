@@ -309,3 +309,6 @@ Added feature engineering techniques
 ## 2025-12-22
 Added transfer learning notes
 
+## 2025-12-26
+Implemented gradient descent algorithm
+
