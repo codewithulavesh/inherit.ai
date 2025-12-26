@@ -273,3 +273,6 @@ Added computer vision techniques
 ## 2025-12-24
 Added NLP preprocessing techniques
 
+## 2025-12-26
+Added ensemble methods
+
