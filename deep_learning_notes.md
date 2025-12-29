@@ -285,3 +285,6 @@ Added CNN explanation
 ## 2025-12-26
 Updated image classification model
 
+## 2025-12-29
+Added transfer learning notes
+
