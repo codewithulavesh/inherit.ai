@@ -312,3 +312,6 @@ Added transfer learning notes
 ## 2025-12-26
 Implemented gradient descent algorithm
 
+## 2025-12-30
+Added bias-variance tradeoff
+
