@@ -258,3 +258,6 @@ Added transfer learning notes
 ## 2025-12-23
 Implemented Q-learning algorithm
 
+## 2025-12-30
+Updated neural network architecture
+
