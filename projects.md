@@ -282,3 +282,6 @@ Added CNN explanation
 ## 2025-12-25
 Added transfer learning notes
 
+## 2025-12-31
+Added K-means clustering
+
