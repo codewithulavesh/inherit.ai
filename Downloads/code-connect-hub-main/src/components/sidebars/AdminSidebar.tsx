@@ -1,6 +1,6 @@
 import {
-  LayoutDashboard, Users, Building2, FolderOpen, Code2, FileText,
-  AlertTriangle, DollarSign, BarChart3, Settings, Eye
+  LayoutDashboard, Users, Building2, AlertTriangle, ShieldCheck,
+  Code2, BarChart3, Settings
 } from 'lucide-react';
 import { NavLink } from '@/components/NavLink';
 import {
@@ -9,15 +9,12 @@ import {
 } from '@/components/ui/sidebar';
 
 const items = [
-  { title: 'Dashboard', url: '/dashboard', icon: LayoutDashboard },
-  { title: 'User Management', url: '/dashboard/users', icon: Users },
-  { title: 'Companies', url: '/dashboard/companies', icon: Building2 },
-  { title: 'Projects', url: '/dashboard/projects', icon: FolderOpen },
-  { title: 'Workspace Monitor', url: '/dashboard/workspace', icon: Eye },
-  { title: 'Bids Control', url: '/dashboard/bids', icon: FileText },
+  { title: 'System Overview', url: '/dashboard', icon: LayoutDashboard },
+  { title: 'Platform Analytics', url: '/dashboard/analytics', icon: BarChart3 },
+  { title: 'Manage Students', url: '/dashboard/users', icon: Users },
+  { title: 'Manage Companies', url: '/dashboard/companies', icon: Building2 },
   { title: 'Disputes', url: '/dashboard/disputes', icon: AlertTriangle },
-  { title: 'Payments', url: '/dashboard/payments', icon: DollarSign },
-  { title: 'Analytics', url: '/dashboard/analytics', icon: BarChart3 },
+  { title: 'Verification', url: '/dashboard/verification', icon: ShieldCheck },
   { title: 'Settings', url: '/dashboard/settings', icon: Settings },
 ];
 
@@ -26,26 +23,31 @@ export default function AdminSidebar() {
   const collapsed = state === 'collapsed';
 
   return (
-    <Sidebar collapsible="icon" className="border-r-0">
-      <div className="p-4 border-b border-sidebar-border">
+    <Sidebar collapsible="icon" className="border-r border-border bg-card">
+      <div className="p-4 border-b border-border bg-background/50 h-14 flex items-center">
         <div className="flex items-center gap-2">
-          <div className="w-8 h-8 rounded-lg gradient-primary flex items-center justify-center shrink-0">
-            <Code2 className="w-5 h-5 text-primary-foreground" />
+          <div className="w-8 h-8 rounded-lg gradient-primary flex items-center justify-center shrink-0 shadow-sm">
+            <Code2 className="w-4 h-4 text-primary-foreground" />
           </div>
-          {!collapsed && <span className="text-sm font-bold text-sidebar-foreground">TechIntern</span>}
+          {!collapsed && <span className="text-sm font-bold text-foreground truncate">TechIntern Connect</span>}
         </div>
       </div>
-      <SidebarContent>
+      <SidebarContent className="bg-card">
         <SidebarGroup>
-          <SidebarGroupLabel>Admin</SidebarGroupLabel>
+          <SidebarGroupLabel className="text-xs font-semibold text-muted-foreground uppercase tracking-wider mb-2 px-4 mt-4">Admin Hub</SidebarGroupLabel>
           <SidebarGroupContent>
-            <SidebarMenu>
+            <SidebarMenu className="gap-1 px-2">
               {items.map((item) => (
                 <SidebarMenuItem key={item.title}>
-                  <SidebarMenuButton asChild>
-                    <NavLink to={item.url} end={item.url === '/dashboard'} className="hover:bg-sidebar-accent" activeClassName="bg-sidebar-accent text-sidebar-primary font-medium">
-                      <item.icon className="mr-2 h-4 w-4 shrink-0" />
-                      {!collapsed && <span>{item.title}</span>}
+                  <SidebarMenuButton asChild tooltip={item.title}>
+                    <NavLink
+                      to={item.url}
+                      end={item.url === '/dashboard'}
+                      className="hover:bg-primary/10 hover:text-primary transition-colors flex items-center gap-3 px-3 py-2 rounded-lg text-muted-foreground"
+                      activeClassName="bg-primary/10 text-primary font-medium shadow-sm"
+                    >
+                      <item.icon className="h-[18px] w-[18px] shrink-0" />
+                      {!collapsed && <span className="text-sm leading-none">{item.title}</span>}
                     </NavLink>
                   </SidebarMenuButton>
                 </SidebarMenuItem>
